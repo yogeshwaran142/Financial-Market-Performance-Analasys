@@ -1,0 +1,12 @@
+Pandas
+NumPy
+EDA
+Data Cleaning
+File Handling
+Seaborn
+Matplotlib
+Google colab
+ETL
+Python
+Power BI
+Excel
